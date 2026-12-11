@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently studying at [the Faculty of Electrical Engineering](https://etf.unibl.org/)
 
-- 📫 How to reach me **novica.tepic@student.etf.unibl.org**
+- 📫 How to reach me **tepicnovica@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
