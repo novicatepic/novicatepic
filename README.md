@@ -1,7 +1,7 @@
 <h1 align="center">Novica Tepić</h1>
-<h3 align="center">A software engineering student</h3>
+<h3 align="center">Technical Lead / Full Stack Software Developer at GeoINOVA d.o.o. Banja Luka</h3>
 
-- 🔭 I’m currently studying at [the Faculty of Electrical Engineering](https://etf.unibl.org/)
+- 🔭 Bachelor of Science in Electrical Engineering – Software Engineering
 
 - 📫 How to reach me **tepicnovica@gmail.com**
 
